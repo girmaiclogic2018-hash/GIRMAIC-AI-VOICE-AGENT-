@@ -1,0 +1,6 @@
+{
+  "name": "Customs CB Voice Agent",
+  "description": "AI Voice Agent for Capacity Building Department in DireDawa Customs Branch office, managed by Girma Haile Bunaro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
